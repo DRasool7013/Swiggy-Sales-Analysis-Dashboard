@@ -109,7 +109,7 @@ If you prefer to keep assets organized, place the preview image in an `images/` 
 ## How to Use
 
 1. Download or clone this repository.
-2. Open `SWIGGY.xlsx` in Microsoft Excel (desktop Excel is recommended for interactive workbook features).
+2. Open [SWIGGY.xlsx](https://github.com/DRasool7013/Swiggy-Sales-Analysis-Dashboard/blob/main/SWIGGY.xlsx) in Microsoft Excel (desktop Excel is recommended for interactive workbook features).
 3. Open the dashboard sheet/view in the workbook.
 4. Use the Month, Restaurant Name, and Category slicers to explore the data.
 5. Review the KPI cards and charts to compare performance under the selected filters.
