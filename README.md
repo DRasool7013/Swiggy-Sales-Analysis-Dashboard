@@ -130,8 +130,12 @@ If you prefer to keep assets organized, place the preview image in an `images/` 
 - This repository documents the supplied workbook; it does not claim that the dashboard is connected to a live Swiggy data feed.
 - Confirm the workbook's formulas, pivot tables, and slicer connections in Excel before changing metric definitions.
 
-## Author
+## 👤 Author
 
-**[Your Name]**  
-Add your GitHub profile, LinkedIn profile, and contact details here.
+** D. Alla Rasool **
+Data Analyst | Excel · Data Visualization · Business Analysis
+📧 rasoolpinjari0@gmail.com
+🔗 LinkedIn: [www.linkedin.com/in/drasool7663]
+🔗 GitHub: [www.github.com/DRasool7013]
+•  [Portfolio](#)
 
