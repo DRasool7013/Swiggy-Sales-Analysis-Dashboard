@@ -17,7 +17,7 @@ The supplied workbook, `SWIGGY.xlsx`, contains four worksheets:
 | `KPI's` | KPI-supporting worksheet |
 | `Analysis` | Analysis and dashboard-supporting worksheet |
 
-The main `Swiggy Data` worksheet has 197,430 data records and 14 columns, plus a header row.
+The main [Swiggy Data](https://github.com/DRasool7013/Swiggy-Sales-Analysis-Dashboard/blob/main/Swiggy%20Raw%20Data%20Excel.xlsx) worksheet has 197,430 data records and 14 columns, plus a header row.
 
 ## 3. Data Dictionary
 
@@ -174,8 +174,3 @@ Swiggy-Sales-Analysis/
 - Add a date-range comparison or year-over-year analysis if the source data supports it.
 - Add a concise findings section with validated numbers from the workbook.
 
-## 12. Author
-
-**[Your Name]**  
-GitHub: [Your GitHub URL]  
-LinkedIn: [Your LinkedIn URL]
